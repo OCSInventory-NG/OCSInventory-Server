@@ -39,10 +39,10 @@ BEGIN{
   }
 }
 
-$Apache::Ocsinventory::VERSION = '2.12.6';
+$Apache::Ocsinventory::VERSION = '2.12.7';
 $Apache::Ocsinventory::MAJOR_VERSION = '2';
 $Apache::Ocsinventory::MINOR_VERSION = '12';
-$Apache::Ocsinventory::BUILD_VERSION = '910';
+$Apache::Ocsinventory::BUILD_VERSION = '920';
 $XML::Simple::PREFERRED_PARSER = 'XML::Parser';
 
 # Ocs modules
